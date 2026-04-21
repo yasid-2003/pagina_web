@@ -1,0 +1,10 @@
+header-mascotas {
+    background-color: rgb(148, 62, 62);
+    padding: 20px;
+    text-align: center;
+}
+
+
+a:hover{
+color: violet;    
+}
