@@ -1,8 +1,74 @@
 h1{ 
-    color:blue;
+    color: #B794F4;
+    font-family: "Nunito Sans", sans-serif;
+    
 }
 
-body {
-        background-color: #ff022c;    
+body{
+    background-color: #1A202C;
+}
+    
+header { 
+    background-color:#2D3748 ;
+    padding: 40px; 
+    margin: 30px;
+    display:flex;
+    flex-direction: row;
+    text-align: center;
+    justify-content:space-around;
+    align-items: center;
+    border-radius: 3rem;
+    list-style: none;
+    
+ }
+ header ul{
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+    list-style: none;
 
+ }
+ header a{
+    color: #E2E8F0
+ }
+#Sobre-Mi{
+    background-color:#2D3748 ;
+    color:#E2E8F0;
+    padding: 40px; 
+    margin: 30px;
+    border-radius: 3rem;
+    list-style: none;
+    line-height: 1.6;
+    font-family: "Nunito Sans", sans-serif;
+}
+
+#Experiencia{
+    background-color:#2D3748 ;
+    color:#E2E8F0;
+    padding: 40px; 
+    margin: 30px;
+    border-radius: 3rem;
+    list-style: none;
+    font-weight: 700;
+
+}
+#proyectos{ background-color:#2D3748 ;
+    color:#E2E8F0;
+    padding: 40px; 
+    margin: 30px;
+    border-radius: 3rem;
+    list-style: none;
+}
+
+#contactos{
+     background-color:#2D3748 ;
+    color:#E2E8F0;
+    padding: 20px; 
+    margin: 30px;
+    border-radius: 3rem;
+    list-style: none;
+}
+
+footer{
+    margin-top: 50px;
 }
